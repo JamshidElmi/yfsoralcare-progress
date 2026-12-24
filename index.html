@@ -19,6 +19,7 @@ th{background:var(--head);font-weight:600}
 th.p,td.p{width:64px;text-align:center}th.s,td.s{width:84px;text-align:center}td.s{font-size:19px}th.w,td.w{width:30%}
 td.w{color:var(--wt);font-size:14px}
 td.m b{font-weight:600}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}.key span{white-space:nowrap}.key .dot{width:16px;height:16px;margin-right:3px;vertical-align:-3px}.key .gap{margin-left:14px}
 .st{list-style:none;margin:8px 0 0;padding:0;font-size:14.5px;color:var(--mut)}.st li{display:flex;gap:9px;padding:3px 0}.st li.ok{color:var(--fg)}
 .st .i{flex:none;font-size:12.5px;line-height:1.7}.st .x{flex:1}
 .dot{display:inline-block;width:19px;height:19px;border-radius:50%;vertical-align:middle;box-shadow:inset -2px -3px 5px rgba(0,0,0,.35),0 0 0 1px rgba(0,0,0,.15)}
@@ -27,12 +28,12 @@ td.m b{font-weight:600}
 .d3{background:radial-gradient(circle at 35% 30%,#fff09a,#e8b923 60%,#9a7808)}
 .d4{background:radial-gradient(circle at 35% 30%,#a9f0c4,#2fb46b 60%,#17703f)}
 .d5{background:radial-gradient(circle at 35% 30%,#dfe6ec,#9fb0bf 60%,#5f6f7f)}
-@media (max-width:640px){main{padding:20px 10px 40px}h1{font-size:24px}h2{font-size:19px}table{border-spacing:3px;font-size:15px}th,td{padding:9px 7px}th{font-size:13px}th.p,td.p{width:36px}th.s,td.s{width:54px}th.w,td.w{width:32%}td.w{font-size:13px}}
+@media (max-width:640px){main{padding:20px 10px 40px}h1{font-size:24px}h2{font-size:19px}.key .gap{margin-left:0}table{border-spacing:3px;font-size:15px}th,td{padding:9px 7px}th{font-size:13px}th.p,td.p{width:36px}th.s,td.s{width:54px}th.w,td.w{width:32%}td.w{font-size:13px}}
 </style></head><body><main>
 <h1>YFSOralCare.com Progress</h1>
 <div class="bar" role="img" aria-label="8% done"><i style="width:8%"></i></div>
 <p class="sub"><b>4 of 51</b> tasks done (8%) &nbsp;·&nbsp; <b>9</b> in progress &nbsp;·&nbsp; <b>41 of 178</b> steps done &nbsp;·&nbsp; updated Dec 24</p>
-<p class="sub">Priority: red critical · orange high · yellow medium &nbsp;|&nbsp; ✅ done · 🔄 in progress · ⬜ to do · 🚧 waiting</p>
+<p class="sub key"><span><i class="dot d1"></i> Critical</span><span><i class="dot d2"></i> High</span><span><i class="dot d3"></i> Medium</span><span class="gap">✅ Done</span><span>🔄 In progress</span><span>⬜ To do</span><span>🚧 Waiting</span></p>
 <h2>1. Foundations</h2><div class='wrap'><table><tr><th class='p'>Pri</th><th>Task</th><th class='s'>Status</th><th class='w'>Waiting on</th></tr>
 <tr><td class='p'><span class='dot d1' title='Critical'></span></td><td class='m'><b>Server and domain preparation</b><ul class='st'><li class='ok'><span class='i' title='Done'>✅</span><span class='x'>Domain connected to Cloudflare (it stays registered at GoDaddy)</span></li><li class='ok'><span class='i' title='Done'>✅</span><span class='x'>DNS records added</span></li><li class='ok'><span class='i' title='Done'>✅</span><span class='x'>Nameservers changed at GoDaddy</span></li><li class='ok'><span class='i' title='Done'>✅</span><span class='x'>New site added on our server</span></li><li class='ok'><span class='i' title='Done'>✅</span><span class='x'>All our other live sites checked, nothing changed on them</span></li></ul></td><td class='s' title='Done'>✅</td><td class='w'></td></tr>
 <tr><td class='p'><span class='dot d1' title='Critical'></span></td><td class='m'><b>Cloudflare: firewall, SSL, server only reachable through the firewall</b><ul class='st'><li class='ok'><span class='i' title='Done'>✅</span><span class='x'>SSL certificate installed, every visit uses HTTPS</span></li><li class='ok'><span class='i' title='Done'>✅</span><span class='x'>Firewall and bot protection rules added, same as our other sites</span></li><li class='ok'><span class='i' title='Done'>✅</span><span class='x'>Login attempts limited</span></li><li class='ok'><span class='i' title='Done'>✅</span><span class='x'>Tested from outside</span></li></ul></td><td class='s' title='Done'>✅</td><td class='w'></td></tr>
